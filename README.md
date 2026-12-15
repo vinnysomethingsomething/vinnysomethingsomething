@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/badge/Telegram-@Vanreaksa-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
   <a href="https://www.instagram.com/Vanreaksa">
-    <img src="https://img.shields.io/badge/Instagram-@Vanreaksa-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-@hmmmsomeonehmmm-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 </p>
 
