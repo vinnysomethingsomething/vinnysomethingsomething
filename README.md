@@ -37,10 +37,10 @@ I'm a passionate developer who loves creating innovative solutions and exploring
 
 ---
 
-## 📫 Let's Connect!
+## 📫 Let's (not) Connect!
 
 <p align="center">
-  Feel free to reach out if you want to collaborate on projects or just have a chat about technology!
+  I'm an introvert and I suspect myself of being a narc </3
 </p>
 
 <p align="center">
