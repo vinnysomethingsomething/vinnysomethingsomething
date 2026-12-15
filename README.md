@@ -26,7 +26,7 @@
 
 ## 🚀 About Me
 
-I'm a passionate developer who loves creating innovative solutions and exploring new technologies. Always eager to learn and take on challenging projects!
+I'm a passionate obsessive developer who loves creating innovative solutions and exploring new technologies. Always eager to learn and take on challenging projects! Also, I like listening to music...?
 
 ## 💻 Tech Stack
 
@@ -50,5 +50,5 @@ I'm a passionate developer who loves creating innovative solutions and exploring
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=さようなら&animation=fadeIn&type=waving&color=gradient&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?text=Adois_vro&animation=fadeIn&type=waving&color=gradient&height=100&section=footer"/>
 </p>
