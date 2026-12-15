@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=こんにちは&animation=fadeIn&type=waving&color=gradient&height=100"/>
+  <img src="https://capsule-render.vercel.app/api?text=What_up_yo&animation=fadeIn&type=waving&color=gradient&height=100"/>
 </p>
 
 <h1 align="center">
