@@ -3,12 +3,13 @@
 </p>
 
 <h1 align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmZqaTVldzNkM29wODM2ajFjaDNidW8wNHYybjlqNWVyM2VudTgzaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/kyFpOXvDtvgEXV95uH/giphy.gif" width="100px" style="vertical-align: middle;"/>
+  <img src="https://media1.tenor.com/m/BRy3tOHOEdgAAAAC/ghost-mwii.gif" width="100px" style="vertical-align: middle;"/>
   Hey, I'm Vinny_Somethingx2!
+  <img src="https://media1.tenor.com/m/BRy3tOHOEdgAAAAC/ghost-mwii.gif" width="100px" style="vertical-align: middle;"/>
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Game+Developer;Always+Learning+New+Things" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Not+a+Full+Stack+Developer;Not+yet+a+Game+Developer;Always+Learning+New+Things" alt="Typing SVG"/>
 </p>
 
 <p align="center">
