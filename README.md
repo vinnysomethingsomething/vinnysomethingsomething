@@ -76,7 +76,7 @@ I don't have everything figured out yet, but that's kind of the point.
   <a href="https://t.me/Vanreaksa">
     <img src="https://img.shields.io/badge/TELEGRAM-@Vanreaksa-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
-  <a href="https://www.instagram.com/Vanreaksa">
+  <a href="https://www.instagram.com/hmmmsomeonehmmm">
     <img src="https://img.shields.io/badge/INSTAGRAM-@hmmmsomeonehmmm-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 </p>
