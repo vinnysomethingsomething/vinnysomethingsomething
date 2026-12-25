@@ -24,6 +24,19 @@
 
 ---
 
+## '00 // WHAT I LEARNED'
+
+Things I've learned during my Digital Literacy and AI class:
+
+- How to create a GitHub account.
+- How to create a repository.
+- How to create a `README.md` file.
+- How to make changes and commit those changes to a repository.
+- How to stay safe when creating and managing a repository.
+
+
+---
+
 ## `01 // WHO AM I?`
 
 ```yaml
