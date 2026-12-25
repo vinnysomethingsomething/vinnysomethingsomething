@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  <code>[ INITIALIZING DEVELOPER PROFILE... ]</code>
+  <code>[ MY DIGITAL LITERACY & AI PORTFOLIO ]</code>
 </h3>
 
 <p align="center">
@@ -14,12 +14,6 @@
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Aspiring+Full+Stack+Developer;Future+Game+Developer+(hopefully);Professional+Bug+Creator;Currently+running+on+curiosity;Turning+random+ideas+into+projects" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-LEARNING-00D4FF?style=flat-square&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/COFFEE-OPTIONAL-7B2FF7?style=flat-square&logo=buymeacoffee&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BUGS-FEATURES-red?style=flat-square&logo=bugsnag&logoColor=white"/>
 </p>
 
 ---
@@ -83,14 +77,8 @@ I don't have everything figured out yet, but that's kind of the point.
 ## `03 // TRANSMISSION CHANNELS`
 
 <p align="center">
-  <a href="mailto:vanreaksashom8@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://t.me/Vanreaksa">
-    <img src="https://img.shields.io/badge/TELEGRAM-@Vanreaksa-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/hmmmsomeonehmmm">
-    <img src="https://img.shields.io/badge/INSTAGRAM-@hmmmsomeonehmmm-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <a href="www.linkedin.com/in/vanreaksa-shom-303a69437">
+    <img src="https://img.shields.io/badge/LINKEDIN-Contact_Me-EA4335?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
 
