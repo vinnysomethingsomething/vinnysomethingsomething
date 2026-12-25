@@ -106,12 +106,5 @@ I don't have everything figured out yet, but that's kind of the point.
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=120&section=footer&animation=fadeIn"/>
 </p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VanreaksaShom&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
-</p>
 
 ---
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=Adois_vro&animation=fadeIn&type=waving&color=gradient&height=100&section=footer"/>
-</p>
